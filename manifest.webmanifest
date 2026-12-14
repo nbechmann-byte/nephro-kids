@@ -1,0 +1,18 @@
+{
+  "name": "Néphi & Moi — Mes super reins",
+  "short_name": "Néphi & Moi",
+  "description": "Application pédagogique interactive pour comprendre le syndrome néphrotique chez l'enfant dès 8 ans.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F4F9FF",
+  "theme_color": "#0ea5e9",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
